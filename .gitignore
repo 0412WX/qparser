@@ -1,0 +1,48 @@
+# Vivado Project Files
+*.xpr
+*.xdc
+*.jou
+*.log
+*.pb
+*.rpt
+*.dcp
+*.wdb
+*.vcd
+*.wlf
+
+# Simulation directories
+xsim.dir/
+xsim.*
+xelab.*
+xvlog.*
+xvhdl.*
+work/
+*.sdb
+*.vdb
+*.rlx
+
+# Backup files
+*.backup.jou
+*.backup.log
+*~
+
+# Vivado generated
+.Xil/
+*.tcl~
+*.jou~
+
+# IP and cache
+*.cache/
+*.ip_user_files/
+*.hw/
+*.runs/
+*.ipsys/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports (keep source reports only)
+reports/*.rpt
+reports/*.dcp
+reports/*.xml
